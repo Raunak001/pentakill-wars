@@ -1,43 +1,50 @@
 {
   "hatz": {
     "name": "Hatz",
-    "pentakills": 34,
-    "win_rate": 47.0,
-    "games": 1289,
-    "wins": 606,
-    "losses": 683,
+    "pentakills": 35,
+    "win_rate": 46.9,
+    "games": 1318,
+    "wins": 618,
+    "losses": 700,
     "avg_kda": {
-      "kills": 12.7,
-      "deaths": 10.4,
-      "assists": 22.5,
+      "kills": 12.6,
+      "deaths": 10.3,
+      "assists": 22.4,
       "ratio": 3.39
     },
     "multi_kills": {
-      "double": 2774,
-      "triple": 664,
-      "quadra": 128
+      "double": 2835,
+      "triple": 677,
+      "quadra": 131
     },
     "top_champs": [
       {
         "name": "Ekko",
         "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Ekko.png",
-        "win_rate": 64,
-        "plays": 70,
-        "kda": 3.45
+        "win_rate": 63,
+        "plays": 71,
+        "kda": 3.44
       },
       {
         "name": "Akshan",
         "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Akshan.png",
-        "win_rate": 50,
-        "plays": 50,
+        "win_rate": 49,
+        "plays": 51,
         "kda": 3.15
       },
       {
         "name": "Pantheon",
         "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/Pantheon.png",
-        "win_rate": 68,
-        "plays": 37,
-        "kda": 3.72
+        "win_rate": 67,
+        "plays": 39,
+        "kda": 3.74
+      },
+      {
+        "name": "Wukong",
+        "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/MonkeyKing.png",
+        "win_rate": 45,
+        "plays": 38,
+        "kda": 3.05
       },
       {
         "name": "Evelynn",
@@ -45,13 +52,6 @@
         "win_rate": 54,
         "plays": 37,
         "kda": 2.89
-      },
-      {
-        "name": "Wukong",
-        "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.24.1/champion/MonkeyKing.png",
-        "win_rate": 44,
-        "plays": 36,
-        "kda": 3.05
       }
     ]
   },
@@ -111,5 +111,5 @@
       }
     ]
   },
-  "lastUpdated": "2026-12-20 02:30 UTC"
+  "lastUpdated": "2026-12-21 02:49 UTC"
 }
